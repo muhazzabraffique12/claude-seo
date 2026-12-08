@@ -9,6 +9,20 @@ metadata:
 compatibility: "Requires BING_WEBMASTER_API_KEY and (optionally) INDEXNOW_KEY in ~/.config/claude-seo/bing-webmaster.json (or $CLAUDE_SEO_PROFILE_DIR/bing-webmaster.json; env vars override). The skill ships with the claude-seo plugin; run extensions/bing-webmaster/install.sh once to store the keys."
 ---
 
+## House rules (AG Digital Productions)
+
+These override any conflicting instruction below.
+
+1. If not already clear from the conversation, ask first: own site or client work?
+2. Own site: give a short, prioritized fix list in chat. No formal report unless asked.
+3. Client work: write findings in plain English. Create the full report only after the user approves it.
+4. Ask before creating any file or audit folder, naming what will be written.
+5. Planning, topics and page decisions: use the `semantic-seo-playbook` skill if available. Content briefs: use `content-brief-builder` if available. Otherwise use this plugin's skills and say so.
+6. Never submit URLs to search engines or indexing APIs, or change a live site, without the user's approval for that action.
+7. Client work: confirm the Search Console / analytics property matches the client before pulling data, and keep each client's files in a separate folder.
+8. Reports: pass `--prepared-by "AG Digital Productions"`; for clients also pass `--client-name`, and `--accent-color` if the user gives one.
+9. Do not add community, promotional or upsell links to any output.
+
 # seo-bing
 
 The non-Google indexing surface. Google still rejects IndexNow (per

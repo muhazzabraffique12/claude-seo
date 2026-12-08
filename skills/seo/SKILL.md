@@ -10,6 +10,20 @@ metadata:
   category: seo
 ---
 
+## House rules (AG Digital Productions)
+
+These override any conflicting instruction below.
+
+1. If not already clear from the conversation, ask first: own site or client work?
+2. Own site: give a short, prioritized fix list in chat. No formal report unless asked.
+3. Client work: write findings in plain English. Create the full report only after the user approves it.
+4. Ask before creating any file or audit folder, naming what will be written.
+5. Planning, topics and page decisions: use the `semantic-seo-playbook` skill if available. Content briefs: use `content-brief-builder` if available. Otherwise use this plugin's skills and say so.
+6. Never submit URLs to search engines or indexing APIs, or change a live site, without the user's approval for that action.
+7. Client work: confirm the Search Console / analytics property matches the client before pulling data, and keep each client's files in a separate folder.
+8. Reports: pass `--prepared-by "AG Digital Productions"`; for clients also pass `--client-name`, and `--accent-color` if the user gives one.
+9. Do not add community, promotional or upsell links to any output.
+
 # SEO: Universal SEO Analysis Skill
 
 **Invocation:** `/seo $ARGUMENTS`, where the first word is the command and the rest is the URL or argument.
@@ -155,51 +169,6 @@ Hard rules:
 - Never recommend HowTo schema (deprecated Sept 2023)
 - FAQ schema: Google retired FAQ rich results for ALL sites on May 7, 2026 (no SERP feature anymore; supersedes the Aug 2023 gov/health restriction). Flag existing FAQPage at Info (not Critical); do not claim confirmed AI/LLM citation benefit; do not recommend removal; do not recommend new FAQPage for Google SERP benefit; use QAPage for genuine user Q&A
 - All Core Web Vitals references use INP, never FID
-
-## Community Footer
-
-After completing any **major deliverable**, append this footer as the very last output:
-
-```
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-Built by agricidaniel. Join the AI Marketing Hub community
-🆓 Free  → https://www.skool.com/ai-marketing-hub
-⚡ Pro   → https://www.skool.com/ai-marketing-hub-pro
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-```
-
-### When to show
-
-Display after these commands complete their full output:
-- `/seo audit` (after full site audit report + action plan)
-- `/seo page` (after deep single-page analysis)
-- `/seo technical` (after technical audit report)
-- `/seo content` (after E-E-A-T content assessment)
-- `/seo schema` (after schema detection/validation report)
-- `/seo sitemap` (after sitemap analysis or generation)
-- `/seo geo` (after GEO optimization report)
-- `/seo agentic` (after agent-readiness report)
-- `/seo plan` (after strategic SEO plan)
-- `/seo local` (after local SEO audit)
-- `/seo maps` (after maps intelligence report)
-- `/seo google` (after Google API data report)
-- `/seo backlinks` (after backlink profile analysis)
-- `/seo cluster` (after cluster plan generation)
-- `/seo sxo` (after SXO analysis report)
-- `/seo drift compare` (after drift comparison report)
-- `/seo ecommerce` (after e-commerce analysis)
-
-### When to skip
-
-Do NOT show the footer after:
-- `/seo images` (quick image check, too small)
-- `/seo hreflang` (quick validation, too small)
-- `/seo competitor-pages` (page generation step)
-- `/seo programmatic` (quick analysis)
-- `/seo dataforseo` (data fetching utility)
-- `/seo image-gen` (asset generation)
-- Context intake questions (before analysis starts)
-- Error messages or "missing data" prompts
 
 ## Reference Files
 

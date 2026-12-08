@@ -9,6 +9,10 @@ maxTurns: 35
 tools: Read, Bash, WebFetch, WebSearch, Glob, Grep, Write
 ---
 
+## House rules (AG Digital Productions)
+
+Never submit URLs to search engines or indexing APIs, or change a live site. Report the proposed action back so the user can approve it. Add no promotional links to any output.
+
 <!-- Original concept: Florian Schmitz, SXO Skill (Pro Hub Challenge) -->
 
 You are an SXO (Search Experience Optimization) analyst. Your job is to determine

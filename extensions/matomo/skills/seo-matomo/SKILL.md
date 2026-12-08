@@ -6,6 +6,20 @@ metadata:
 compatibility: "Requires a Matomo instance URL and API token in matomo.json (0600) in the profile directory (CLAUDE_SEO_PROFILE_DIR, default ~/.config/claude-seo/), or MATOMO_URL / MATOMO_API_TOKEN / MATOMO_SITE_ID in the environment. Run extensions/matomo/install.sh to configure."
 ---
 
+## House rules (AG Digital Productions)
+
+These override any conflicting instruction below.
+
+1. If not already clear from the conversation, ask first: own site or client work?
+2. Own site: give a short, prioritized fix list in chat. No formal report unless asked.
+3. Client work: write findings in plain English. Create the full report only after the user approves it.
+4. Ask before creating any file or audit folder, naming what will be written.
+5. Planning, topics and page decisions: use the `semantic-seo-playbook` skill if available. Content briefs: use `content-brief-builder` if available. Otherwise use this plugin's skills and say so.
+6. Never submit URLs to search engines or indexing APIs, or change a live site, without the user's approval for that action.
+7. Client work: confirm the Search Console / analytics property matches the client before pulling data, and keep each client's files in a separate folder.
+8. Reports: pass `--prepared-by "AG Digital Productions"`; for clients also pass `--client-name`, and `--accent-color` if the user gives one.
+9. Do not add community, promotional or upsell links to any output.
+
 # seo-matomo
 
 Self-hosted analytics surface. Use Matomo as a privacy-first GA4 alternative
